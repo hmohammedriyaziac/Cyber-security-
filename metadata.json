@@ -1,0 +1,5 @@
+{
+  "name": "Copy of CyberGuard: Password Strength & Brute-Force Sim",
+  "description": "A React-based cybersecurity tool that analyzes password entropy, simulates brute-force attacks, hashes passwords securely, and uses Gemini AI to provide expert security feedback.",
+  "requestFramePermissions": []
+}
